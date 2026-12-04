@@ -3,8 +3,8 @@
   "apkUrl": "https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk",
   "version": "2.0.32",
   "versionCode": 32,
+  "sha256": "e3b902abe44feea52d5605f32318e9b01238d5158957bf236fb8484f70e13cc1",
   "certSha256": "42:DD:22:7A:2A:34:D5:ED:FB:17:04:89:A4:4D:47:B4:E5:CA:89:4F:AD:3F:A2:59:4B:AA:0F:EE:10:03:AB:41",
   "host": "github-releases",
-  "updatedAt": "2026-12-04T10:16:57.788Z",
-  "sha256": "049c68e1c8fd0485d317eb4a6f226042cb4fd18bcf5f1ad2019c6f34cd16cf6e"
+  "updatedAt": "2026-12-04T10:16:57.788Z"
 }
