@@ -1,10 +1,10 @@
 {
   "repo": "omarvio-live/omarvio.browser.apk",
   "apkUrl": "https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk",
-  "version": "2.0.33",
-  "versionCode": 33,
+  "version": "2.0.34",
+  "versionCode": 34,
   "certSha256": "42:DD:22:7A:2A:34:D5:ED:FB:17:04:89:A4:4D:47:B4:E5:CA:89:4F:AD:3F:A2:59:4B:AA:0F:EE:10:03:AB:41",
   "host": "github-releases",
-  "updatedAt": "2026-12-05T13:13:03.093Z",
-  "sha256": "3418b670b15492eb0314431c889e673ca428d5c079344064a98965df6e78db94"
+  "updatedAt": "2026-12-07T20:30:29.729Z",
+  "sha256": "5fbe0674f8e5eca0952558ccfaa5075e0e4ec8fa33a15528552e684e5255badf"
 }
