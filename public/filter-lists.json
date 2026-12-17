@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.25.1",
-  "updatedAt": "2026-11-25T00:00:00.000Z",
-  "source": "OMARVIO Zero-Tracker Static CDN Filter Registry",
+  "version": "2026.12.16.1",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "source": "OMARVIO Zero-Tracker Static CDN 8-List Filter Registry (v2.0.42)",
   "lists": {
     "easylist": [
       "doubleclick.net",
@@ -98,6 +98,46 @@
       "adsco.re",
       "malware-traffic.net",
       "phishing-test.omarvio.invalid"
+    ],
+    "adguard": [
+      "appmetrica.yandex.com",
+      "metrica.yandex.com",
+      "yandexadexchange.net",
+      "ads.yahoo.com",
+      "ads.linkedin.com",
+      "px.ads.linkedin.com",
+      "ads-twitter.com",
+      "analytics.twitter.com",
+      "analytics.tiktok.com",
+      "bat.bing.com",
+      "ad.doubleclick.net",
+      "adclick.g.doubleclick.net",
+      "pixel.wp.com",
+      "stats.wp.com"
+    ],
+    "regional": [
+      "eskimi.com",
+      "adgebra.co.in",
+      "colombiaonline.com",
+      "vcommission.com",
+      "andbeyond.media",
+      "forkmedia.in",
+      "izooto.com",
+      "inmobi.com",
+      "pokkt.com",
+      "purplepatch.online",
+      "g&r.com",
+      "green-red.com",
+      "ads.bikroy.com"
+    ],
+    "annoyances": [
+      "cookiebot.com",
+      "onetrust.com",
+      "cookielaw.org",
+      "consensu.org",
+      "trustarc.com",
+      "truste.com",
+      "quantcast.mgr.consensu.org"
     ]
   }
 }
