@@ -10,7 +10,7 @@
 | Package | Details | Download / Verification |
 | :--- | :--- | :--- |
 | **Android Universal APK** | Android 15 / 16 / 17 supported (`targetSdk 35`, `com.omarvio.browser`) | [Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Latest Release](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
-| **File `SHA-256` Digest** | Verified in [`public/apk-release.json`](./public/apk-release.json) | `6adf3ad329c3d84dd45598bc01acae8261828f9e348bda26f993f5ab312e048a` |
+| **File `SHA-256` Digest** | Verified in [`public/apk-release.json`](./public/apk-release.json) | `4b6718f9a78e1f0622d51d1f08e26254b0a12f099a0fadb66da193428864a70c` |
 | **Signing Cert `SHA-256`** | Locked **OMARVIO GLOBAL LTD.** key | `42:DD:22:7A:2A:34:D5:ED:FB:17:04:89:A4:4D:47:B4:E5:CA:89:4F:AD:3F:A2:59:4B:AA:0F:EE:10:03:AB:41` |
 | **Filter Lists Manifest** | Local on-device filter metadata | [`public/filter-lists.json`](./public/filter-lists.json) |
 | **Digital Asset Links** | Package & certificate binding | [`public/.well-known/assetlinks.json`](./public/.well-known/assetlinks.json) |
