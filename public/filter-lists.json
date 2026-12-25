@@ -1,7 +1,7 @@
 {
   "version": "2026.12.16.1",
   "updatedAt": "2026-12-16T00:00:00.000Z",
-  "source": "OMARVIO Zero-Tracker Static CDN 8-List Filter Registry (v2.0.42)",
+  "source": "OMARVIO Zero-Tracker Static CDN 8-List Filter Registry (v2.0.49)",
   "lists": {
     "easylist": [
       "doubleclick.net",
@@ -126,7 +126,6 @@
       "inmobi.com",
       "pokkt.com",
       "purplepatch.online",
-      "g&r.com",
       "green-red.com",
       "ads.bikroy.com"
     ],
