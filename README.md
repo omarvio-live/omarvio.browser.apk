@@ -1,16 +1,16 @@
-# OMARVIO BROWSER — Official Android APK Release (`v2.0.57`)
+# OMARVIO BROWSER — Official Android APK Release (`v2.0.58`)
 
 > **Binary-Only Release Repository:** This repository publishes verified Android release binaries (`.apk` / `.aab`) and release manifests only (zero source code).  
 > **Full Open-Source Code, Documentation & Complete Terms:** **[https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source)**
 
 ---
 
-## Official Android Downloads (`v2.0.57` · `versionCode 57`)
+## Official Android Downloads (`v2.0.58` · `versionCode 58`)
 
 | Package | Details | Download / Verification |
 | :--- | :--- | :--- |
 | **Android Universal APK** | Android 15 / 16 / 17 supported (`targetSdk 35`, `com.omarvio.browser`) | [Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Latest Release](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
-| **File `SHA-256` Digest** | Verified in [`public/apk-release.json`](./public/apk-release.json) | `a81d9348b502a6b69ad26787426333f50a91ed0a02d8d458838bfe6de2f71333` |
+| **File `SHA-256` Digest** | Verified in [`public/apk-release.json`](./public/apk-release.json) | `f28e927f54165cb763d6d8f010349cd0e7e0bd2f46c4a2f0e44c956ea4f05c2f` |
 | **Signing Cert `SHA-256`** | Locked **OMARVIO GLOBAL LTD.** key | `42:DD:22:7A:2A:34:D5:ED:FB:17:04:89:A4:4D:47:B4:E5:CA:89:4F:AD:3F:A2:59:4B:AA:0F:EE:10:03:AB:41` |
 | **Filter Lists Manifest** | Local on-device filter metadata | [`public/filter-lists.json`](./public/filter-lists.json) |
 | **Digital Asset Links** | Package & certificate binding | [`public/.well-known/assetlinks.json`](./public/.well-known/assetlinks.json) |
